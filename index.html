@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>けやきホーム｜架空のコーポレートサイト</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta name="description" content="家族の成長に寄り添う、心地よい暮らしのリフォーム。社長と職人が最初から最後まで担当します。現地調査・お見積もりは無料です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ヘッダー(固定) -->
+<header class="site-header">
+  <h1 class="logo"><a class="brand" href="#">
+    <img class="brand-mark" src="img/logo.webp" alt="ロゴマーク">
+    <span class="brand-text"><span class="brand-ja">けやきホーム</span><span class="brand-en">KEYAKI HOME CO., LTD.</span></span>
+  </a></h1>
+  <div class="header-main">
+    <div class="header-right">
+      <div class="header-cta">
+        <a class="btn cta-w" role="link" aria-disabled="true" aria-label="メールにて問い合わせ info@example.com"><span class="main"><span aria-hidden="true">✉</span><span class="t">お問い合わせ</span></span><small class="hours">info@example.com</small></a>
+        <a class="btn cta-w" role="link" aria-disabled="true" aria-label="電話 000-0000-0000（営業時間 9:00〜18:00、定休日 水曜日）"><span class="main"><span aria-hidden="true">☎</span><span class="t">000-0000-0000</span></span><small class="hours">営業時間 9:00〜18:00／定休日 水曜日</small></a>
+      </div>
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="#reason">選ばれる理由</a></li>
+          <li><a href="#works">施工事例</a></li>
+          <li><a href="#price">料金の目安</a></li>
+          <li><a href="#flow">工事の流れ</a></li>
+          <li><a href="#company">会社紹介</a></li>
+          <li><a href="#blog">ブログ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <button class="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ハンバーガーメニュー(右から開く) -->
+<div class="overlay" data-close></div>
+<nav class="drawer" id="drawer" aria-label="サイトメニュー" aria-hidden="true">
+  <button class="drawer-close" type="button" aria-label="メニューを閉じる" data-close>×</button>
+  <ul>
+    <li><a href="#reason" data-close>選ばれる理由</a></li>
+    <li><a href="#works" data-close>施工事例</a></li>
+    <li><a href="#price" data-close>料金の目安</a></li>
+    <li><a href="#flow" data-close>工事の流れ</a></li>
+    <li><a href="#company" data-close>会社紹介</a></li>
+    <li><a href="#blog" data-close>ブログ</a></li>
+    <li><a role="link" aria-disabled="true">よくあるご質問</a></li>
+    <li><a href="#access" data-close>アクセス</a></li>
+  </ul>
+</nav>
+
+<main>
+  <!-- ファーストビュー(画像3枚をCSSで自動切り替え) -->
+  <section class="fv" aria-label="メインビジュアル">
+    <div class="fv-slides">
+      <!-- 画像を差し替える場合は、src と alt を書き換えてください -->
+      <div class="fv-slide"><picture><source media="(max-width: 767px)" srcset="img/fv1-sp.webp"><img src="img/fv1.webp" alt="リビングでくつろぐ家族"></picture></div>
+      <div class="fv-slide"><picture><source media="(max-width: 767px)" srcset="img/fv2-sp.webp"><img src="img/fv2-family-overhead.webp" alt="明るいリビングで食卓を囲む家族"></picture></div>
+      <div class="fv-slide"><picture><source media="(max-width: 767px)" srcset="img/fv3-sp.webp"><img src="img/fv3.webp" alt="夕暮れの平屋の外観"></picture></div>
+    </div>
+    <p class="fv-catch">家族の成長に寄り添う、<br>心地よい暮らしのリフォーム。</p>
+    <a class="btn lg" role="link" aria-disabled="true">相談・お見積もり無料 →</a>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="sec" id="reason" aria-labelledby="reason-title">
+    <div class="inner reason-layout">
+      <div class="reason-intro">
+        <h2 id="reason-title" data-aos="fade-up">
+          <span class="reason-label">選ばれる理由</span>
+          <span class="reason-title-en" lang="en" aria-hidden="true">Why<br>Choose Us</span>
+        </h2>
+        <p>家族の暮らしに、<br>ずっと寄り添う工務店</p>
+      </div>
+      <ol class="reason-list" role="list">
+        <li>
+          <span class="reason-number" aria-hidden="true">01</span>
+          <div>
+            <h3>自社一貫担当</h3>
+            <p>大工出身の職人が、<br>最初から最後まで一貫して担当します。</p>
+          </div>
+        </li>
+        <li>
+          <span class="reason-number" aria-hidden="true">02</span>
+          <div>
+            <h3>暮らしに合わせたご提案</h3>
+            <p>暮らしに寄り添う、<br>オーダーメイドのリフォーム。</p>
+          </div>
+        </li>
+        <li>
+          <span class="reason-number" aria-hidden="true">03</span>
+          <div>
+            <h3>1年後点検・5年間保証</h3>
+            <p>アフターケアも安心。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 施工事例 -->
+  <section class="sec" id="works">
+    <div class="inner">
+      <h2 class="sec-title sec-title-bilingual" data-aos="fade-up"><span class="sec-title-ja">施工事例</span><span class="sec-title-en" lang="en" aria-hidden="true">Works</span></h2>
+      <div class="works-carousel" aria-label="施工事例">
+        <div class="works-slides" id="works-slides" aria-live="polite">
+        <article class="work" aria-label="施工事例 1 / 3">
+          <figure><div class="work-image"><img src="img/case1.jpg" alt="和室とリビングをつなげた広いLDK"></div></figure>
+          <div class="work-body">
+            <div class="work-meta"><span lang="en">CASE 01</span><span>リフォーム</span></div>
+            <h3>和室とリビングをつなげて、広いLDKに。</h3>
+            <p class="work-household">30代のご夫婦と、お子さま2人</p>
+            <p>築20年の戸建て</p>
+            <dl class="work-stats">
+              <div><dt>工期</dt><dd>約 <strong>3</strong> 週間</dd></div>
+              <div><dt>費用</dt><dd>約 <strong>280</strong> 万円</dd></div>
+            </dl>
+            <div class="voice"><img src="img/voice1.webp" alt=""><p><b>お客さまの声</b>子どもが遊ぶ様子を、キッチンから見られるようになりました。</p></div>
+          </div>
+        </article>
+        <article class="work" aria-label="施工事例 2 / 3">
+          <figure><div class="work-image"><img src="img/case2.jpg" alt="2つに分けた子ども部屋"></div></figure>
+          <div class="work-body">
+            <div class="work-meta"><span lang="en">CASE 02</span><span>リフォーム</span></div>
+            <h3>子ども部屋を2つに分ける。</h3>
+            <p class="work-household">40代のご夫婦と、小学生のお子さま2人</p>
+            <p>築12年の戸建て</p>
+            <dl class="work-stats">
+              <div><dt>工期</dt><dd>約 <strong>1</strong> 週間</dd></div>
+              <div><dt>費用</dt><dd>約 <strong>45</strong> 万円</dd></div>
+            </dl>
+            <div class="voice"><img src="img/voice2.webp" alt=""><p><b>お客さまの声</b>将来、また1部屋に戻せるように作りました。</p></div>
+          </div>
+        </article>
+        <article class="work" aria-label="施工事例 3 / 3">
+          <figure><div class="work-image"><img src="img/case3.jpg" alt="壁付けから対面になったキッチン"></div></figure>
+          <div class="work-body">
+            <div class="work-meta"><span lang="en">CASE 03</span><span>リフォーム</span></div>
+            <h3>壁付けのキッチンを、対面キッチンに。</h3>
+            <p class="work-household">30代のご夫婦と、赤ちゃん</p>
+            <p>築15年のマンション</p>
+            <dl class="work-stats">
+              <div><dt>工期</dt><dd>約 <strong>2</strong> 週間</dd></div>
+              <div><dt>費用</dt><dd>約 <strong>190</strong> 万円</dd></div>
+            </dl>
+            <div class="voice"><img src="img/voice3.webp" alt=""><p><b>お客さまの声</b>料理をしながら、赤ちゃんの様子が分かるようになりました。</p></div>
+          </div>
+        </article>
+        </div>
+        <div class="works-controls" hidden>
+          <button class="works-prev" type="button" aria-label="前の施工事例">‹</button>
+          <div class="works-dots" aria-label="施工事例を選択">
+            <button type="button" aria-label="施工事例1を表示" aria-pressed="true"></button>
+            <button type="button" aria-label="施工事例2を表示" aria-pressed="false"></button>
+            <button type="button" aria-label="施工事例3を表示" aria-pressed="false"></button>
+          </div>
+          <button class="works-next" type="button" aria-label="次の施工事例">›</button>
+        </div>
+      </div>
+      <p class="more"><a role="link" aria-disabled="true">施工一覧を見る</a></p>
+    </div>
+  </section>
+
+  <!-- 料金の目安 -->
+  <section class="sec" id="price">
+    <div class="inner narrow">
+      <h2 class="sec-title sec-title-bilingual" data-aos="fade-up"><span class="sec-title-ja">料金の目安</span><span class="sec-title-en" lang="en" aria-hidden="true">Price Guide</span></h2>
+      <table class="price-table">
+        <thead><tr><th scope="col">工事内容</th><th scope="col">費用の目安</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">子ども部屋を2つに分ける（間仕切りの壁と扉）</th><td><span class="price-mobile-label" aria-hidden="true">費用の目安</span><span class="price-amount">約<strong>40</strong>万円〜</span></td></tr>
+          <tr><th scope="row">和室とリビングをつなげて、広いLDKにする</th><td><span class="price-mobile-label" aria-hidden="true">費用の目安</span><span class="price-amount">約<strong>250</strong>万円〜</span></td></tr>
+          <tr><th scope="row">壁紙と床の張りかえ（6畳）</th><td><span class="price-mobile-label" aria-hidden="true">費用の目安</span><span class="price-amount">約<strong>15</strong>万円〜</span></td></tr>
+          <tr><th scope="row">対面キッチンにする</th><td><span class="price-mobile-label" aria-hidden="true">費用の目安</span><span class="price-amount">約<strong>180</strong>万円〜</span></td></tr>
+        </tbody>
+      </table>
+      <div class="notice">
+        <div class="notice-main"><h3><svg class="notice-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>お見積もりについて</h3><p>お住まいの状態によって費用は変わります。<br>正確な金額は、現地調査のうえでお見積もりいたします。</p></div>
+        <div class="notice-area"><h3><svg class="notice-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>対応エリア</h3><p>〇〇市、△△市、□□市<br>（事務所から車で30分くらいまで）</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工事の流れ -->
+  <section class="sec" id="flow">
+    <div class="inner">
+      <h2 class="sec-title sec-title-bilingual" data-aos="fade-up"><span class="sec-title-ja">工事の流れ</span><span class="sec-title-en" lang="en" aria-hidden="true">Our Process</span></h2>
+      <div class="flow-layout">
+      <p class="lead">ご相談からアフターサービスまで一貫してサポートいたします</p>
+      <ol class="flow">
+        <li><div class="step-head"><span class="badge">STEP<b>1</b></span><h3>ご相談（無料）</h3></div><img class="step-ill" src="img/flow-icon-1.svg" alt=""><p class="bubble">電話・メールで、お気軽にどうぞ。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>2</b></span><h3>現地調査（無料）</h3></div><img class="step-ill" src="img/flow-icon-2.svg" alt=""><p class="bubble">お宅に伺って、現地を見ます。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>3</b></span><h3>プラン・お見積もり提案（無料）</h3></div><img class="step-ill" src="img/flow-icon-3.svg" alt=""><p class="bubble">ご要望に合わせてご提案します。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>4</b></span><h3>ご契約</h3></div><img class="step-ill" src="img/flow-icon-4.svg" alt=""><p class="bubble">プランとお見積もりにご納得いただけたら、ご契約です。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>5</b></span><h3>工事</h3></div><img class="step-ill" src="img/flow-icon-5.svg" alt=""><p class="bubble">職人が、最初から最後まで担当します。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>6</b></span><h3>お引き渡し</h3></div><img class="step-ill" src="img/flow-icon-6.svg" alt=""><p class="bubble">仕上がりをご確認いただき、お引き渡しします。</p></li>
+        <li><div class="step-head"><span class="badge">STEP<b>7</b></span><h3>アフターサービス</h3></div><img class="step-ill" src="img/flow-icon-7.svg" alt=""><p class="bubble">1年後に点検。<br>工事の保証は5年間です。</p></li>
+      </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会社紹介 -->
+  <section class="sec" id="company">
+    <div class="inner">
+      <h2 class="sec-title sec-title-bilingual" data-aos="fade-up"><span class="sec-title-ja">会社紹介</span><span class="sec-title-en" lang="en" aria-hidden="true">About Us</span></h2>
+      <div class="company-panel">
+        <div class="ceo">
+          <div class="ceo-text">
+            <p class="company-label" lang="en" aria-hidden="true">MESSAGE</p>
+            <h3>家族の成長とともに、住まいも変わっていく。</h3>
+            <p>15年前、大工だった私が、けやきホームを立ち上げました。</p>
+            <p>お子さまの成長に合わせたリフォームを、最初から最後まで、私と職人が責任をもって担当します。（仮）</p>
+            <p class="ceo-signature">けやきホーム　社長</p>
+          </div>
+          <figure><img src="img/company-ceo.webp" alt="施工箇所と図面を確認する様子"></figure>
+        </div>
+        <section class="company-team" aria-label="スタッフ紹介">
+          <div class="staff-list">
+            <article class="staff">
+              <div class="staff-avatar" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48" fill="currentColor" focusable="false"><circle cx="24" cy="15" r="8"/><path d="M9 39v-3a15 15 0 0 1 30 0v3z"/></svg></div>
+              <p class="staff-role">営業・設計担当</p>
+              <p>暮らしに合ったプランをご提案します。（仮）</p>
+            </article>
+            <article class="staff">
+              <div class="staff-avatar" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48" fill="currentColor" focusable="false"><circle cx="24" cy="15" r="8"/><path d="M9 39v-3a15 15 0 0 1 30 0v3z"/></svg></div>
+              <p class="staff-role">職人</p>
+              <p>責任をもって施工します。（仮）</p>
+            </article>
+            <article class="staff">
+              <div class="staff-avatar" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48" fill="currentColor" focusable="false"><circle cx="24" cy="15" r="8"/><path d="M9 39v-3a15 15 0 0 1 30 0v3z"/></svg></div>
+              <p class="staff-role">職人</p>
+              <p>一つひとつ丁寧に作業します。（仮）</p>
+            </article>
+            <article class="staff">
+              <div class="staff-avatar" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48" fill="currentColor" focusable="false"><circle cx="24" cy="15" r="8"/><path d="M9 39v-3a15 15 0 0 1 30 0v3z"/></svg></div>
+              <p class="staff-role">職人</p>
+              <p>仕上がりまでしっかり見届けます。（仮）</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ブログ -->
+  <section class="sec" id="blog">
+    <div class="inner">
+      <h2 class="blog-title" lang="en">BLOG</h2>
+      <div class="grid3">
+        <article class="post"><a role="link" aria-disabled="true"><figure><img src="img/blog1.webp" alt="リフォームした洗面所"></figure><time>2026.xx.xx（仮）</time><h3>施工事例を更新しました（仮）</h3></a></article>
+        <article class="post"><a role="link" aria-disabled="true"><figure><img src="img/blog2.webp" alt="リフォーム工事中の室内"></figure><time>2026.xx.xx（仮）</time><h3>現場の様子をご紹介します（仮）</h3></a></article>
+        <article class="post"><a role="link" aria-disabled="true"><figure><img src="img/blog3.webp" alt="テーブルを囲んで相談する様子"></figure><time>2026.xx.xx（仮）</time><h3>リフォームのご相談について（仮）</h3></a></article>
+      </div>
+      <p class="more"><a role="link" aria-disabled="true">ブログを全部みる</a></p>
+    </div>
+  </section>
+
+  <!-- 再度CTA -->
+  <section class="cta2">
+    <h2>まずはお気軽にご相談ください。</h2>
+    <p>現地調査・お見積もりは無料で承ります。</p>
+    <div class="cta2-btns">
+      <a class="btn lg cta-w" role="link" aria-disabled="true"><span class="main"><span aria-hidden="true">✉</span>お問い合わせ</span><small class="hours">info@example.com</small></a>
+      <a class="btn lg cta-w" role="link" aria-disabled="true"><span class="main"><span aria-hidden="true">☎</span>000-0000-0000</span><small class="hours">営業時間 9:00〜18:00／定休日 水曜日</small></a>
+    </div>
+  </section>
+</main>
+
+<!-- フッター -->
+<footer class="site-footer" id="access">
+  <div class="inner footer-grid">
+    <div>
+      <h2 class="brand">
+        <!-- ロゴマークの配置場所(フッター) -->
+        <img class="brand-mark" src="img/logo.webp" alt="ロゴマーク">
+        <span class="brand-text"><span class="brand-ja">けやきホーム</span><span class="brand-en">KEYAKI HOME CO., LTD.</span></span>
+      </h2>
+      <dl>
+        <dt>住所</dt><dd>〒000-0000　〇〇市けやき通り5丁目21-3</dd>
+        <dt>電話</dt><dd><a role="link" aria-disabled="true">000-0000-0000</a></dd>
+        <dt>メール</dt><dd><a role="link" aria-disabled="true">info@example.com</a></dd>
+        <dt>営業時間</dt><dd>9:00〜18:00（定休日：水曜日）</dd>
+        <dt>駐車場</dt><dd>3台</dd>
+        <dt>対応エリア</dt><dd>〇〇市、△△市、□□市（事務所から車で30分くらいまで）</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <iframe title="千里中央駅周辺の地図（イメージ）" src="https://www.google.com/maps?q=大阪府豊中市千里中央駅&amp;hl=ja&amp;z=15&amp;output=embed" width="560" height="280" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <p>※所在地・地図はイメージです。実際の店舗はありません。</p>
+    </div>
+  </div>
+  <p class="site-disclaimer">※当サイトはポートフォリオ用に制作した架空の企業サイトです。掲載写真はすべてイメージです。お問い合わせ・お見積もりはできません。</p>
+  <p class="copy">Copyright © 2026 KEYAKI HOME CO., LTD.</p>
+</footer>
+
+<button class="back-to-top" type="button" aria-label="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span></button>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
