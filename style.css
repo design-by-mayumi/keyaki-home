@@ -253,9 +253,13 @@ body.menu-open .drawer{transform:none;visibility:visible}
   .drawer{width:100%;padding:88px 8vw 40px}
   .drawer li>a{font-size:20px;padding:20px 4px}
   .drawer li>a.sub{font-size:15px;padding-bottom:20px}
-  .work{grid-template-columns:1fr}
+  .work{grid-template-columns:minmax(0,1fr);min-width:0}
+  .work figure,.work-body{min-width:0}
+  .work-meta{flex-wrap:wrap;gap:4px 10px;font-size:clamp(14px,4vw,16px)}
+  .work-meta span{white-space:nowrap}
+  .work-meta span:last-child{margin-left:auto}
   .works-carousel{container-type:inline-size}
-  .works-slides{margin-inline:20px}
+  .works-slides{margin-inline:20px;grid-template-columns:minmax(0,1fr)}
   .works-prev,.works-next{width:32px;height:32px;border:1px solid #d9d9d6;box-shadow:0 2px 6px rgba(0,0,0,.12)}
   .works-prev{left:-12px}
   .works-next{right:-12px}
