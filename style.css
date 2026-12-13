@@ -277,7 +277,7 @@ body.menu-open .drawer{transform:none;visibility:visible}
   .price-table th,.price-table td{border:0;padding:14px 16px}
   .price-table tbody th{grid-column:1/-1;padding-bottom:0}
   .price-table tbody td{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:4px 12px;white-space:nowrap}
-  .price-amount{flex:none;white-space:nowrap;text-align:right}
+  .price-amount{flex:none;min-width:8rem;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
   .price-mobile-label{display:block;margin-bottom:0;font-size:.875rem;line-height:1.5}
   .flow-layout .lead{margin:-18px 0 28px;text-align:left}
   .flow{display:flex;flex-direction:column;flex-wrap:nowrap;gap:26px}
